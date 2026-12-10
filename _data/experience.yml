@@ -1,5 +1,6 @@
 - layout: left
   company: K2코리아
+  logo: 'https://www.google.com/s2/favicons?domain=k2group.co.kr&sz=128'
   job_title: 커머스시스템팀 · K-Village 커머스 서비스
   dates: 2026.10 ~ 재직 중
   quote: >
@@ -19,9 +20,10 @@
       - 백업 · 임시 테이블 식별 및 정리를 통한 데이터 관리 환경 개선
 
 - layout: left
-  company: 핌즈(주)
+  company: 굿스플로(현 핌즈)
+  logo: 'https://www.google.com/s2/favicons?domain=goodsflow.com&sz=128'
   link: https://pimz.co.kr/
-  job_title: 굿스플로 셀러스팀 SaaS 서비스개발
+  job_title: 셀러스팀 · SaaS 서비스 개발
   dates: 2024.02 ~ 2026.10
   quote: >
     물류 플랫폼 신규 런칭부터 대규모 트래픽 서비스로 성장까지 전 과정 주도
