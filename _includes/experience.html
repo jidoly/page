@@ -1,6 +1,36 @@
+<style>
+  .experience-container .experience-company {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .experience-container .experience-company h4 {
+    margin: 0;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+  .experience-container .experience-company-logo {
+    display: inline-flex;
+    flex: 0 0 48px;
+    width: 48px;
+    height: 48px;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    border: 1px solid #e6e8ec;
+    border-radius: 10px;
+  }
+  .experience-container .experience-company-logo img {
+    display: block;
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+  }
+</style>
 <div class="container experience-container">
   <h3>{{ site.experience_title | default: "Experience" }}</h3>
   {% for experience in site.data.experience %}
-    {% include {{ experience.layout | default: 'left' | append: ".html" | prepend: "v1/" }} item=experience %}
+    {% include {{ experience.layout | default: 'left' | append: ".html" }} item=experience %}
   {% endfor %}
 </div>
