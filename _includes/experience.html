@@ -27,6 +27,10 @@
     height: 36px;
     object-fit: contain;
   }
+  /* Recolor only the official dark K2 mark to its familiar brand red. */
+  .experience-container .experience-company-logo img.experience-k2-red {
+    filter: brightness(0) saturate(100%) invert(15%) sepia(99%) saturate(5960%) hue-rotate(352deg) brightness(97%) contrast(111%);
+  }
 </style>
 <div class="container experience-container">
   <h3>{{ site.experience_title | default: "Experience" }}</h3>
